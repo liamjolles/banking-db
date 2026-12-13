@@ -13,7 +13,6 @@ Files
 - schema.sql - creates the database and tables
 - data.sql - fills the tables with sample data
 - app.py - the app
-- requirements.txt - Python packages needed
 
 
 Setup
@@ -28,7 +27,6 @@ In a terminal, inside the project folder:
 
     python3 -m venv .venv
     source .venv/bin/activate
-    pip install -r requirements.txt
 
 3. Password
 
