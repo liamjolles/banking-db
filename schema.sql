@@ -56,7 +56,6 @@ CREATE TABLE OWNS (
     FOREIGN KEY (Account_no)  REFERENCES ACCOUNT(Account_no)
 );
 
--- TRANSACTION and Timestamp are SQL keywords, so they are quoted with backticks
 CREATE TABLE `TRANSACTION` (
     Account_no   INT           NOT NULL,
     Txn_no       INT           NOT NULL,
